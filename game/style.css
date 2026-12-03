@@ -1,0 +1,93 @@
+/* Lantern Loop Rally: page chrome and the HUD that stays off the road. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a1220;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  position: relative;
+  width: 1280px;
+  height: 720px;
+  margin: 0 auto;
+}
+
+#game {
+  display: block;
+  width: 1280px;
+  height: 720px;
+  background: #2c5d3f;
+}
+
+#hud {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.hud-box {
+  background: rgba(10, 18, 30, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  color: #fff;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.1;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.hud-label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #ffd166;
+  font-weight: 700;
+}
+
+#hud-speed-box {
+  margin-left: auto;
+  font-size: 30px;
+  color: #ffd166;
+}
+
+#hud-speed-box .hud-label { color: #fff; }
+
+#hud-msg {
+  position: absolute;
+  top: 92px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  color: #ffd166;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+#minimap {
+  position: absolute;
+  right: 12px;
+  bottom: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  background: rgba(10, 18, 30, 0.65);
+}
+
+#help {
+  position: absolute;
+  left: 12px;
+  bottom: 10px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  pointer-events: none;
+}
